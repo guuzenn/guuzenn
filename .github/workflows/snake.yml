@@ -14,12 +14,19 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?palette=github-light&color_snake=#8839ef
             dist/snake-dark.svg?palette=github-dark&color_snake=#cba6f7&color_dots=#313244,#45475a,#585b70,#b4befe,#cba6f7&color_background=transparent
+
+      - name: contributions card
+        run: bash scripts/year-card.sh "${{ github.repository_owner }}" dist/year.svg
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

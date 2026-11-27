@@ -72,7 +72,7 @@
 <h3 align="center">// activity</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=guuzenn&theme=catppuccin-mocha&hide_border=true&border_radius=8" alt="GitHub streak" />
+  <img src="https://raw.githubusercontent.com/guuzenn/guuzenn/output/year.svg" alt="contributions in the last 12 months" />
 </p>
 
 <p align="center">
