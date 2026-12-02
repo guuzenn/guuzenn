@@ -40,7 +40,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-1e1e2e?style=for-the-badge&logo=nextdotjs&logoColor=cdd6f4" height="25" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-1e1e2e?style=for-the-badge&logo=react&logoColor=89dceb" height="25" alt="React" />
+  <img src="https://img.shields.io/badge/React-1e1e2e?style=for-the-badge&logo=react&logoColor=89dceb&cacheSeconds=86400" height="25" alt="React" />
   <img src="https://img.shields.io/badge/Vue.js-1e1e2e?style=for-the-badge&logo=vuedotjs&logoColor=a6e3a1" height="25" alt="Vue.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-1e1e2e?style=for-the-badge&logo=tailwindcss&logoColor=89dceb" height="25" alt="Tailwind CSS" />
 </p>
