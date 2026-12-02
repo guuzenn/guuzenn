@@ -23,10 +23,11 @@ jobs:
             dist/snake.svg?palette=github-light&color_snake=#8839ef
             dist/snake-dark.svg?palette=github-dark&color_snake=#cba6f7&color_dots=#313244,#45475a,#585b70,#b4befe,#cba6f7&color_background=transparent
 
-      - name: contributions card
+      - name: stats cards
         run: |
           sudo chown -R "$USER" dist
           bash scripts/year-card.sh "${{ github.repository_owner }}" dist/year.svg
+          bash scripts/activity-graph.sh "${{ github.repository_owner }}" dist/graph.svg
         env:
           GH_TOKEN: ${{ github.token }}
 

@@ -76,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=guuzenn&bg_color=1e1e2e&color=cdd6f4&title_color=cba6f7&line=cba6f7&point=f5c2e7&area=true&area_color=cba6f7&hide_border=true&radius=8&custom_title=contributions" alt="contribution graph" />
+  <img src="https://raw.githubusercontent.com/guuzenn/guuzenn/output/graph.svg" alt="weekly contributions, last 12 months" />
 </p>
 
 <p align="center">
